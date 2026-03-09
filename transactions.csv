@@ -1,0 +1,10 @@
+transactionId,userId,amount,status,category
+T1,U1,1200,SUCCESS,Electronics
+T2,U2,300,FAILED,Clothing
+T3,U1,,SUCCESS,Groceries
+T4,U3,1500,SUCCESS,Electronics
+T5,U2,abc,SUCCESS,Clothing
+T6,U4,900,SUCCESS
+T7,U5,450,FAILED,Groceries
+T8,U6,1000,SUCCESS,Electronics
+T1,U1,1200,SUCCESS,Electronics
